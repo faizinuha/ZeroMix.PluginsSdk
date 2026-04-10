@@ -4,7 +4,7 @@
   "description": "Menampilkan aktivitas coding Kakak ke Discord secara otomatis tanpa token!",
   "version": "1.0.0",
   "icon": "logo.png",
-  "publisher": "FaizExe",
+  "publisher": "Zuanzi",
   "repository": {
     "type": "git",
     "url": "https://github.com/Faizzyyy/antigrafity-discord-rpc"
