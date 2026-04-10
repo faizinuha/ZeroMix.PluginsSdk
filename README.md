@@ -2,7 +2,7 @@
 
 Tampilkan aktivitas coding Kakak ke dunia dengan gaya! Extension ini secara otomatis menghubungkan Visual Studio Code Kakak ke Discord Rich Presence tanpa ribet, tanpa token, dan 100% Aman.
 
-![Logo](https://raw.githubusercontent.com/discordjs/rpc-logo/master/rpc-logo.png) *(Ganti dengan logo AntiGrafity Kakak nanti!)*
+![Logo](logo.png)
 
 ## ✨ Fitur Unggulan
 - **Otomatis Terhubung**: Tidak perlu copy-paste token Discord. Cukup buka VS Code dan Discord, sisanya beres!

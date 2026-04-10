@@ -2,7 +2,7 @@
   "name": "antigrafity-discord-rich-presence",
   "displayName": "AntiGrafity Discord Rich Presence",
   "description": "Menampilkan aktivitas coding Kakak ke Discord secara otomatis tanpa token!",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "icon": "logo.png",
   "publisher": "ZakyEvenso12",
   "repository": {
