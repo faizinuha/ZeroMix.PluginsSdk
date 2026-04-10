@@ -60,5 +60,5 @@ nunit-*.xml
 node_modules/
 .node_modules/
 .node_modules/
-antigrafity-discord-rich-presence-1.0.0.vsix
+antigrafity-discord-rich-presence-1.0.5.vsix
 .vsix
