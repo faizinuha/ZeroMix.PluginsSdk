@@ -1,0 +1,46 @@
+{
+  "name": "antigrafity-discord-rich-presence",
+  "displayName": "AntiGrafity Discord Rich Presence",
+  "description": "Menampilkan aktivitas coding Kakak ke Discord secara otomatis tanpa token!",
+  "version": "1.0.0",
+  "icon": "logo.png",
+  "publisher": "FaizExe",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Faizzyyy/antigrafity-discord-rpc"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "pricing": "Free",
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "configuration": {
+      "title": "AntiGrafity Discord RPC",
+      "properties": {
+        "antigrafity.rpc.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Aktifkan atau matikan Discord Rich Presence."
+        },
+        "antigrafity.rpc.details": {
+          "type": "string",
+          "default": "Coding dikala hujan...",
+          "description": "Pesan detail yang muncul di Discord."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "postinstall": "npm install discord-rpc"
+  },
+  "dependencies": {
+    "discord-rpc": "^4.0.1"
+  }
+}

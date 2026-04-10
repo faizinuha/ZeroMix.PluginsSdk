@@ -1,0 +1,10 @@
+.vscode/**
+.vscode-test/**
+out/**
+.gitignore
+.yarnrc
+.npmrc
+.editorconfig
+**/*.map
+**/*.tsbuildinfo
+.github/**
